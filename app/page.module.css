@@ -1,0 +1,372 @@
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 2rem;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background-color: #fafafa;
+  min-height: 100vh;
+}
+
+.header {
+  margin-bottom: 3rem;
+  padding-bottom: 2rem;
+  border-bottom: 2px solid #e0e0e0;
+}
+
+.title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin: 0 0 1rem 0;
+  color: #1a1a1a;
+}
+
+.description {
+  font-size: 1.1rem;
+  color: #666;
+  margin: 0 0 1.5rem 0;
+}
+
+.meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  font-size: 0.9rem;
+  color: #888;
+}
+
+.sourceCount {
+  font-weight: 500;
+  color: #0070f3;
+}
+
+.refreshButton {
+  background-color: #0070f3;
+  color: white;
+  border: none;
+  padding: 0.5rem 1.5rem;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: background-color 0.2s;
+}
+
+.refreshButton:hover {
+  background-color: #0051cc;
+}
+
+.refreshButton:active {
+  transform: scale(0.98);
+}
+
+.main {
+  margin-bottom: 3rem;
+}
+
+.viewToggle {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 2rem;
+  justify-content: center;
+}
+
+.viewButton {
+  background-color: white;
+  color: #666;
+  border: 2px solid #e0e0e0;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.viewButton:hover {
+  border-color: #0070f3;
+  color: #0070f3;
+}
+
+.viewButton.active {
+  background-color: #0070f3;
+  color: white;
+  border-color: #0070f3;
+}
+
+.sourcesContainer {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 2rem;
+  align-items: start;
+}
+
+/* Allow more columns on larger screens */
+@media (min-width: 1600px) {
+  .sourcesContainer {
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  }
+}
+
+/* For 3-4 sources, ensure they fit nicely */
+@media (min-width: 1200px) and (max-width: 1599px) {
+  .sourcesContainer {
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  }
+}
+
+/* Tab Layout Styles */
+.tabsContainer {
+  width: 100%;
+}
+
+.tabButtons {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 2rem;
+  border-bottom: 2px solid #e0e0e0;
+  flex-wrap: wrap;
+}
+
+.tabButton {
+  background-color: transparent;
+  color: #666;
+  border: none;
+  border-bottom: 3px solid transparent;
+  padding: 1rem 1.5rem;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: all 0.2s;
+  position: relative;
+  margin-bottom: -2px;
+}
+
+.tabButton:hover {
+  color: #0070f3;
+  background-color: #f5f5f5;
+}
+
+.tabButton.tabActive {
+  color: #0070f3;
+  border-bottom-color: #0070f3;
+  background-color: transparent;
+}
+
+.errorBadge {
+  margin-left: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.tabContent {
+  width: 100%;
+}
+
+.newsSource {
+  background-color: white;
+  border-radius: 8px;
+  padding: 2rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.sourceHeader {
+  margin-bottom: 2rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 2px solid #e0e0e0;
+}
+
+.sourceTitle {
+  font-size: 1.75rem;
+  font-weight: 600;
+  margin: 0 0 0.5rem 0;
+  color: #1a1a1a;
+}
+
+.sourceDescription {
+  font-size: 1rem;
+  color: #666;
+  margin: 0.5rem 0 0 0;
+}
+
+.sourceError {
+  color: #d32f2f;
+  font-size: 0.9rem;
+  margin: 0.5rem 0 0 0;
+}
+
+.newsList {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.newsItem {
+  background-color: #fafafa;
+  padding: 1.5rem;
+  border-radius: 8px;
+  border: 1px solid #e0e0e0;
+  transition: box-shadow 0.2s, border-color 0.2s;
+}
+
+.newsItem:hover {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border-color: #0070f3;
+}
+
+.newsTitle {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin: 0 0 0.75rem 0;
+  color: #1a1a1a;
+  line-height: 1.3;
+}
+
+.newsDate {
+  display: block;
+  font-size: 0.85rem;
+  color: #888;
+  margin-bottom: 0.5rem;
+}
+
+.newsAuthor {
+  font-size: 0.9rem;
+  color: #666;
+  margin: 0 0 1rem 0;
+  font-style: italic;
+}
+
+.newsDescription {
+  font-size: 1rem;
+  color: #444;
+  margin: 1rem 0;
+  line-height: 1.7;
+  white-space: pre-wrap;
+}
+
+.newsLink {
+  display: inline-block;
+  margin-top: 1rem;
+  color: #0070f3;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.newsLink:hover {
+  color: #0051cc;
+  text-decoration: underline;
+}
+
+.divider {
+  border: none;
+  border-top: 1px solid #e0e0e0;
+  margin: 2rem 0 0 0;
+}
+
+.loading,
+.error,
+.empty {
+  text-align: center;
+  padding: 3rem;
+  font-size: 1.1rem;
+  color: #666;
+}
+
+.error {
+  color: #d32f2f;
+}
+
+.error h2 {
+  margin-top: 0;
+  color: #d32f2f;
+}
+
+.footer {
+  text-align: center;
+  padding: 2rem 0;
+  border-top: 1px solid #e0e0e0;
+  color: #888;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 1024px) {
+  .sourcesContainer {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* For tablets, allow 2 columns if space permits */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .sourcesContainer {
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 1rem;
+    max-width: 100%;
+  }
+
+  .title {
+    font-size: 2rem;
+  }
+
+  .newsSource {
+    padding: 1.5rem;
+  }
+
+  .sourceTitle {
+    font-size: 1.5rem;
+  }
+
+  .newsItem {
+    padding: 1.5rem;
+  }
+
+  .newsTitle {
+    font-size: 1.1rem;
+  }
+
+  .meta {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .sourcesContainer {
+    gap: 2rem;
+    grid-template-columns: 1fr;
+  }
+
+  .viewToggle {
+    flex-direction: column;
+  }
+
+  .viewButton {
+    width: 100%;
+  }
+
+  .tabButtons {
+    flex-direction: column;
+    border-bottom: none;
+  }
+
+  .tabButton {
+    border-bottom: none;
+    border-left: 3px solid transparent;
+    margin-bottom: 0.5rem;
+    margin-left: 0;
+    text-align: left;
+  }
+
+  .tabButton.tabActive {
+    border-left-color: #0070f3;
+    border-bottom-color: transparent;
+    background-color: #f5f5f5;
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "newsSources": [
+    {
+      "name": "RT News",
+      "url": "https://rt.com/rss"
+    },
+    {
+      "name": "KP Perm",
+      "url": "http://kp.ru/rss/newskpperm.xml"
+    },
+    {
+        "name": "Lenta.ru",
+        "url": "http://lenta.ru/rss/news"
+    },
+    {
+        "name": "АИФ",
+        "url": "https://aif.ru/rss/politics.php"
+    }
+
+  ]
+}
