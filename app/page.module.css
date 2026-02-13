@@ -1,5 +1,5 @@
 .container {
-  max-width: 1400px;
+  max-width: 2000px;
   margin: 0 auto;
   padding: 2rem;
   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
@@ -101,13 +101,56 @@
 
 .sourcesContainer {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
-  gap: 2rem;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
   align-items: start;
 }
 
-/* Allow more columns on larger screens */
-@media (min-width: 1600px) {
+/* Allow up to 6 columns on very large screens */
+@media (min-width: 2000px) {
+  .sourcesContainer {
+    grid-template-columns: repeat(6, 1fr);
+    gap: 1.5rem;
+  }
+  
+  .newsSource {
+    padding: 1.5rem;
+  }
+  
+  .sourceTitle {
+    font-size: 1.5rem;
+  }
+  
+  .newsItem {
+    padding: 1.25rem;
+  }
+  
+  .newsTitle {
+    font-size: 1.1rem;
+  }
+  
+  .newsDescription {
+    font-size: 0.9rem;
+  }
+}
+
+/* 5-6 columns on large screens */
+@media (min-width: 1800px) and (max-width: 1999px) {
+  .sourcesContainer {
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  }
+  
+  .newsSource {
+    padding: 1.5rem;
+  }
+  
+  .newsItem {
+    padding: 1.25rem;
+  }
+}
+
+/* 4-5 columns on medium-large screens */
+@media (min-width: 1600px) and (max-width: 1799px) {
   .sourcesContainer {
     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
   }

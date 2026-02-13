@@ -5,8 +5,23 @@
       "url": "https://rt.com/rss"
     },
     {
-      "name": "KP Perm",
-      "url": "http://kp.ru/rss/newskpperm.xml"
+        "name": "PBS News",
+        "url": "https://www.pbs.org/newshour/feeds/rss/headlines"
+        
+    },
+    {
+        "name": "CBC News",
+        "url": "https://www.cbc.ca/webfeed/rss/rss-topstories"
+        
+    },
+    {
+        "name": "FOX News",
+        "url": "https://moxie.foxnews.com/google-publisher/politics.xml"
+        
+    },
+    {
+      "name": "News",
+      "url": "https://mskvremya.ru/rss.xml"
     },
     {
         "name": "Lenta.ru",
